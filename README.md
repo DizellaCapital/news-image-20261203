@@ -1,5 +1,11 @@
 # The Daily Oracle — 3 December 2026
 
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/DizellaCapital/news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/DizellaCapital/news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+
+Bounty: [make.fun/bounty/news-image-20261203](https://make.fun/bounty/news-image-20261203)
+
 A newspaper front page that sums up the world's news of Thursday
 3 December 2026 in one image.
 
@@ -8,13 +14,13 @@ Berkshire Hathaway announced on 1 December that he passed away
 peacefully; tributes poured in from Omaha to Wall Street through
 3 December. Born 30 August 1930, he took control of Berkshire in
 1965 and built it from a $20 million textile mill into a
-$1.2 trillion empire. He was chief executive until the end of 2025
+$1.2 trillion empire. He was CEO until the end of 2025
 and chairman until September 2026; Greg Abel succeeded him.
 
 Also today: Kim Jong Un arrives in Beijing for his first state visit
 to China in 15 years; the U.S. House votes to force the release of
 more Epstein files; Brent crude passes $96 a barrel; Los Angeles
-warns of life-threatening flash floods; Russian strikes kill 24
+warns of life-threatening deluge; Russian strikes kill 24
 across Ukraine; Oxford names "slopaganda" its Word of the Year 2026.
 
 ## How it is made
